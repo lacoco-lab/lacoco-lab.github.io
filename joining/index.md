@@ -68,7 +68,7 @@ In your email to Michael (mhahn@lst.uni-saarland.de), please include:
 * a brief statement explaining your motivation to apply to this position (please specifically refer to one or more recent publications from our group)
 * contact details of 2 or 3 references.
 
-*Note: Please apply via the central portals or to specific open calls when possible. You can consider direct application when the deadlines are far away.*
+*Note: Please apply via the central portals or to specific open calls when possible. When the deadlines are far way, you can instead consider direct application.*
 
 <!--For the current round of recruitment, applications received by **18 June 2026** will receive full consideration.-->
 
