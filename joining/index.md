@@ -92,8 +92,7 @@ In your email to Michael (mhahn@lst.uni-saarland.de), please include:
 You can directly apply to our lab by email. Start dates are flexible and can be negotiated.
 In your email to Michael (apply-mh@lst.uni-saarland.de), please include:
 * a cover letter that specifies what qualifies you for the position
-* an academic CV
-* a list of academic publications
+* an academic CV, with a list of academic publications,
 * a piece of scientific writing (e.g., a paper, or a thesis),
 * copies of academic degree certificates
 * names of two or three potential references
