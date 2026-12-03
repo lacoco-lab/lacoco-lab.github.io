@@ -99,7 +99,9 @@ In your email to Michael (apply-mh@lst.uni-saarland.de), please include:
 * names of two or three potential references
 * statement (up to 2 pages) outlining your motivation for applying to this position (please specifically refer to one or more recent publications from our group).
 
-Please include the reference W2947 in the e-mail subject. You find the legally binding call [here](https://www.uni-saarland.de/fileadmin/upload/verwaltung/stellen/Wissenschaftler/W2947.pdf).
+Please include the reference W2947 in the e-mail subject.
+Please apply by December 31, 2026.
+You find the legally binding call [here](https://www.uni-saarland.de/fileadmin/upload/verwaltung/stellen/Wissenschaftler/W2947.pdf).
 
 ### Joining  as an Intern
 
