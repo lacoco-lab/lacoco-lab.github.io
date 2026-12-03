@@ -90,11 +90,16 @@ In your email to Michael (mhahn@lst.uni-saarland.de), please include:
 ### Joining as a Postdoc
 
 You can directly apply to our lab by email. Start dates are flexible and can be negotiated.
-In your email to Michael (mhahn@lst.uni-saarland.de), please include:
-* your CV
-* your transcripts
-* a brief statement explaining your motivation to apply to this position (please specifically refer to one or more recent publications from our group)
-* contact details of 2 or 3 references.
+In your email to Michael (apply-mh@lst.uni-saarland.de), please include:
+* a cover letter that specifies what qualifies you for the position
+* an academic CV
+* a list of academic publications
+* a piece of scientific writing (e.g., a paper, or a thesis),
+* copies of academic degree certificates
+* names of two or three potential references
+* statement (up to 2 pages) outlining your motivation for applying to this position (please specifically refer to one or more recent publications from our group).
+
+Please include the reference W2947 in the e-mail subject. You find the legally binding call [here](https://www.uni-saarland.de/fileadmin/upload/verwaltung/stellen/Wissenschaftler/W2947.pdf).
 
 ### Joining  as an Intern
 
