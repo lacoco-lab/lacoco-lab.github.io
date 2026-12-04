@@ -102,6 +102,8 @@ Please include the reference W2947 in the e-mail subject.
 Please apply by December 31, 2026.
 You find the legally binding call [here](https://www.uni-saarland.de/fileadmin/upload/verwaltung/stellen/Wissenschaftler/W2947.pdf).
 
+You can additionally consider applying to positions at the [Algorithms and Complexity Group at MPI for Informatics](https://www.mpi-inf.mpg.de/departments/algorithms-complexity/research/learning-and-llm-theory).
+
 ### Joining  as an Intern
 
 We take interns (undergraduate or graduate) around the year. If you’re an undergraduate from outside Germany, we may be able to provide housing but generally can’t pay a stipend. If you’re a graduate student, we might also be able to pay you.
