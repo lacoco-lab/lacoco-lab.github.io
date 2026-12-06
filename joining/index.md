@@ -1,5 +1,25 @@
 # Joining our lab
 
+
+### At a glance: Upcoming opportunities:
+<ul>
+<li>
+PhD positions via <a href="https://www.imprs-trust.mpg.de/">International Max Planck Research School on Trustworthy Computing (IMPRS-TRUST)</a> (by December 15)
+</li>
+<li>
+Postdocs in our lab, see below for instructions (by December 31)
+</li>
+<li>
+Postdoc in the <a href="https://www.mpi-inf.mpg.de/departments/algorithms-complexity/research/learning-and-llm-theory">Algorithms and Complexity Group at MPI for Informatics</a>, see <a href="https://www.mpi-inf.mpg.de/departments/algorithms-complexity/offers/postdoc">here</a>
+</li>
+</ul>
+</span>
+</b>
+<br>
+
+
+
+
 ### Please read before reaching out
 
 **tl;dr: Do not use AI when reaching out to us!** We receive a great number of inquiries, and do not have capacity to respond to all. These days, many of them read like written by AI. If you prompt an LLM to write an effective email, it's likely to read exactly like that of everyone else who did the same. You're much more likely to get our attention if you write your email yourself!
