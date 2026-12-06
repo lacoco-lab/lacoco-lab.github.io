@@ -13,8 +13,6 @@ Postdocs in our lab, see below for instructions (by December 31)
 Postdoc in the <a href="https://www.mpi-inf.mpg.de/departments/algorithms-complexity/research/learning-and-llm-theory">Algorithms and Complexity Group at MPI for Informatics</a>, see <a href="https://www.mpi-inf.mpg.de/departments/algorithms-complexity/offers/postdoc">here</a>
 </li>
 </ul>
-</span>
-</b>
 <br>
 
 
