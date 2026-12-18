@@ -1,19 +1,18 @@
 # Postdoc Positions
 
-The [Language, Computation, and Cognition Lab (LaCoCo)](https://lacoco-lab.github.io/home/) at [Saarland Informatics Campus](https://saarland-informatics-campus.de/) (Saarbrücken, Germany), directed by [Michael Hahn](www.mhahn.info), invites applications for postdoc positions, with a flexible start date.
+The [Language, Computation, and Cognition Lab (LaCoCo)](https://lacoco-lab.github.io/home/) at [Saarland Informatics Campus](https://saarland-informatics-campus.de/) (Saarbrücken, Germany), directed by [Michael Hahn](www.mhahn.info), invites applications for up to three postdoc positions, with a flexible start date.
 
 The successful candidates will be part of the ERC project REALM “Foundations for Reliable Language Model Reasoning via Inductive Biases”, or will closely collaborate with it.
 
 
 ## Research Areas
 
-We’re especially excited about projects on the science of Large Language Models (LLMs), such as:
-
-*    Theoretical foundations for AI safety
-*    New architectures and efficient reasoning for LLMs
-*    Mechanistic interpretability
-*    Theoretical foundations of intelligence and agentic LLM systems
-*    Mathematical foundations of LLMs, e.g., computational complexity, learning theory
+Possible topics include, but are not limited to:
+* Theory for LLMs (e.g., Statistical Learning Theory, Computational Complexity, Feature Geometry).
+* Mechanistic Interpretability for LLMs.
+* Foundations of agentic LLM systems.
+* Foundations of LLM reasoning.
+* Foundations of AI safety
 
 You’ll have substantial freedom to shape your topic within the lab’s scope.
 
