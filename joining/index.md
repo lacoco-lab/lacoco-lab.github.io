@@ -4,7 +4,7 @@
 ### At a glance: Upcoming opportunities:
 <ul>
 <li>
-PhD positions via <a href="https://www.imprs-trust.mpg.de/">International Max Planck Research School on Trustworthy Computing (IMPRS-TRUST)</a> (by December 15)
+PhD positions, see below for instructions  <!-- via <a href="https://www.imprs-trust.mpg.de/">International Max Planck Research School on Trustworthy Computing (IMPRS-TRUST)</a> (by December 15)-->
 </li>
 <li>
 Postdocs in our lab, see below for instructions (by December 31)
@@ -34,7 +34,7 @@ Please note that we expect applicants to have excellent programming skills, and 
 
 ### Joining  as a PhD Student
 
-**Next deadline: December 15 2026 via [International Max Planck Research School on Trustworthy Computing (IMPRS-TRUST)](https://www.imprs-trust.mpg.de/).**
+<!--**Next deadline: December 15 2026 via [International Max Planck Research School on Trustworthy Computing (IMPRS-TRUST)](https://www.imprs-trust.mpg.de/).**-->
 
 We offer fully funded PhD positions. As is typical in Europe, PhDs are expected to take 3-4 years. 
 Our PhD students are affiliated with the [Saarbrücken Graduate School of Computer Science](https://www.graduateschool-computerscience.de/). 
