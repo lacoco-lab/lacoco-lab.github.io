@@ -19,12 +19,12 @@ You’ll have substantial freedom to shape your topic within the lab’s scope.
 
 Some representative publications:
 
-*    Discovering Interpretable Algorithms by Decompiling Transformers to RASP (ICML 2026, https://arxiv.org/abs/2602.08857)
-*    Decomposing Representation Space into Interpretable Subspaces with Unsupervised Learning (ICLR 2026, https://arxiv.org/abs/2508.01916)
-*    Why are Sensitive Functions Hard for Transformers? (ACL 2024, https://aclanthology.org/2024.acl-long.800/)
-*    Benefits and Limitations of Communication in Multi-Agent Reasoning (ICLR 2026, https://arxiv.org/abs/2510.13903)
-*    How Few-Shot Examples Add Up: A Causal Decomposition of Function Vectors in In-Context Learning (ICML 2026, https://arxiv.org/abs/2605.16591)
-*    Quantitative Generalization Bounds for Multi-Layer Transformers: A Few Long Strings can Beat Many Short Ones (ICLR 2027, https://arxiv.org/abs/2610.35715)
+*    [Discovering Interpretable Algorithms by Decompiling Transformers to RASP](https://arxiv.org/abs/2602.08857) (ICML 2026)
+*    [Decomposing Representation Space into Interpretable Subspaces with Unsupervised Learning](https://arxiv.org/abs/2508.01916) (ICLR 2026)
+*    [Why are Sensitive Functions Hard for Transformers?](https://aclanthology.org/2024.acl-long.800/) (ACL 2024)
+*    [Benefits and Limitations of Communication in Multi-Agent Reasoning](https://arxiv.org/abs/2510.13903) (ICLR 2026)
+*    [How Few-Shot Examples Add Up: A Causal Decomposition of Function Vectors in In-Context Learning](https://arxiv.org/abs/2605.16591) (ICML 2026)
+*    [Quantitative Generalization Bounds for Multi-Layer Transformers: A Few Long Strings can Beat Many Short Ones](https://arxiv.org/abs/2610.35715) (ICLR 2027)
 
 
 ## About the Lab
@@ -43,5 +43,5 @@ In your email to Michael (apply-mh@lst.uni-saarland.de), please include:
 * statement (up to 2 pages) outlining your motivation for applying to this position (please specifically refer to one or more recent publications from our group).
 
 Please include the reference W2947 in the e-mail subject.
-Please apply by December 31, 2026.
+Please apply by **December 31, 2026**.
 You find the legally binding call [here](https://www.uni-saarland.de/fileadmin/upload/verwaltung/stellen/Wissenschaftler/W2947.pdf).
